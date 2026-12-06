@@ -1,7 +1,7 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - adgh.txt
-# Update time: 2026-12-06 23:41:05
+# Update time: 2026-12-06 23:43:42
 # Expires: 12 hours
-# Total: 665288
+# Total: 665298
 # Repo URL:: https://github.com/hululu1068/AdGuard-Rule
 
 ###################################   合并/去重自以下规则   ####################################
@@ -1371,7 +1371,6 @@
 ||airup-romania.com^
 ||airupsrbija.com^
 ||aizipai.cn^
-||aldi-life.vip^
 ||alindflepkaty14.pages.dev^
 ||aliyaoberbrunnergreg21.myshopify.com^
 ||allcars.cn^
@@ -1446,6 +1445,7 @@
 ||bncentertainment.com^
 ||bnidigital.com^
 ||bombardina.pl^
+||booking.id36183016.date^
 ||boutiqueondemand.com^
 ||bradcroninnapo82.myshopify.com^
 ||breakshirts.com^
@@ -1503,7 +1503,6 @@
 ||cracksway.com^
 ||cryptot.net^
 ||customizerbox.com^
-||cutty.app^
 ||cycle100percent.com^
 ||czasnakino.pl^
 ||czwcvfbc.page.link^
@@ -1515,6 +1514,7 @@
 ||datempire.com^
 ||dautee.com^
 ||davidsmovingco.com^
+||dbhmnp.shop^
 ||debridlink.com^
 ||decoryourhome.store^
 ||deergift.com^
@@ -1548,13 +1548,15 @@
 ||easypayment.me^
 ||ecomicrolab.com^
 ||ecs-online.ffm.to^
-||edgeupgrade.com^
 ||edwardjhutley107375938786edwardjrhutley70205433153583usps.com^
+||elonmusk2x.org^
+||eltacosu.lol^
 ||emberio.com^
 ||enchantestore.myshopify.com^
 ||envisiongear.com^
 ||equiwarmpro.co^
 ||eset.co.il^
+||eshaalfawson.shop^
 ||esl-gaming.com^
 ||estiloserena.com.br^
 ||etaindia.org^
@@ -1615,6 +1617,7 @@
 ||findglocal.com^
 ||finnews7.wordpress.com^
 ||fitgirl-repacks-site.org^
+||fitgirl-repacks.vip^
 ||fiusps.com^
 ||fixpub.com^
 ||flattee.com^
@@ -1768,6 +1771,7 @@
 ||kra18.com^
 ||kuyhaa.cc^
 ||lasercutjewelry.net^
+||laterrhymeascertain.world^
 ||lds.xyz^
 ||lemstore.com^
 ||leonoremanry.sa.com^
@@ -1786,6 +1790,7 @@
 ||lisabuddy.com^
 ||litcomplex.com^
 ||load.365analytics.xyz^
+||lomoor.com^
 ||look-like-star.myshopify.com^
 ||lozly.com^
 ||lp.voucheras.com^
@@ -1805,6 +1810,7 @@
 ||maxdebrid.com^
 ||mayor4london.com^
 ||mcds100.com^
+||meaningift.com^
 ||mega-heritage.com^
 ||mega-kino.pl^
 ||microngroup.pro^
@@ -1858,7 +1864,6 @@
 ||navi30.ru^
 ||navi33.com^
 ||navi35.com^
-||navi36.com^
 ||navi36.ru^
 ||navi38.ru^
 ||navi39.ru^
@@ -1896,6 +1901,7 @@
 ||newpipe.app^
 ||next24.easypayment.me^
 ||nextmrolympia.com^
+||nextstephire.net^
 ||nicelegant.com^
 ||niche3d.us^
 ||nip1.com^
@@ -1986,7 +1992,6 @@
 ||prpages.com^
 ||pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com^
 ||pumb.easypayment.me^
-||punyauang.xyz^
 ||q3i5q2r6.stackpathcdn.com^
 ||qq51f.short.gy^
 ||quitasueno.com^
@@ -2039,6 +2044,7 @@
 ||singleflirt.com^
 ||skincheap.com^
 ||skinszone.net^
+||skipped.vip^
 ||skyfollowerbridge.com^
 ||sligen.com^
 ||slimsyrups.ca^
@@ -2062,7 +2068,6 @@
 ||sportswearfanatics.com^
 ||sportswearforfans.com^
 ||spotgee.com^
-||spreadstores.com^
 ||stableuniswap.xyz^
 ||staging.zendrop.com^
 ||stallioncredit.com^
@@ -2098,11 +2103,9 @@
 ||tartannewzealand.myshopify.com^
 ||tatatowers.com^
 ||tbao684tryo.com^
-||tdgrop168.vip^
 ||teezill.com^
 ||telegramweb.vercel.app^
 ||telemarktalk.com^
-||terinaverkler.click^
 ||terverystaio.info^
 ||teslacar.io^
 ||theeaglebrand.company.site^
@@ -2134,13 +2137,13 @@
 ||trivo.uk^
 ||trkucibqy.com^
 ||tronilnk.com^
-||trump-drop.org^
 ||trumpsupport.help^
 ||turtleclient.xyz^
 ||twinsbio.com^
 ||twitchlogger.robalmeister.workers.dev^
 ||twitterr.com^
 ||ucureo.com^
+||udemy-creators.com^
 ||udrop.com^
 ||uk-tweed-jackets.com^
 ||ultimate-tech-products.myshopify.com^
@@ -2150,11 +2153,13 @@
 ||unifully.com^
 ||uniswap.host^
 ||uniswap.ro^
+||uniswap1.life^
 ||uniswapagent.com^
 ||uniswapai.xyz^
 ||uniswapapp.xyz^
 ||uniswapbot.xyz^
 ||uniswapcapital.xyz^
+||uniswapcriterion.org^
 ||uniswapdao.xyz^
 ||uniswapdefi.xyz^
 ||uniswapetf.xyz^
@@ -2164,13 +2169,11 @@
 ||uniswaplender.xyz^
 ||uniswaplending.xyz^
 ||uniswapnft.xyz^
-||uniswaps-v3.org^
 ||uniswapstake.xyz^
 ||uniswapstaking.xyz^
 ||uniswaptoken.xyz^
 ||uniswaptrading.xyz^
 ||universityofqatarrectorate.godaddysites.com^
-||updatesnow.click^
 ||upfilm.pl^
 ||uplevelreward.com^
 ||uprising.kip.pro^
@@ -239066,6 +239069,7 @@
 ||al.mtrx.travel^
 ||al.mtrxs.dev^
 ||alarmeddrag.com^
+||aldi-life.vip^
 ||aldkfsd.cn^
 ||ale-gratka.pl^
 ||aleckspales.cfd^
@@ -242030,6 +242034,7 @@
 ||cutegirls.cc^
 ||cutesaucepuppy.com^
 ||cutoffclerks.com^
+||cutty.app^
 ||cuvetteacknown.com^
 ||cv4.workers.dev^
 ||cvent.axiatraders.com^
@@ -242980,6 +242985,7 @@
 ||edge.bnmla.com^
 ||edge.mdcgate.com^
 ||edgelib.net^
+||edgeupgrade.com^
 ||edirect.hotkeys.com^
 ||edisk.ukr.net.ssl2.in^
 ||edisonlee.net^
@@ -248300,6 +248306,7 @@
 ||nauf.fr^
 ||navegador.oi.com.br^
 ||navegador.telefonica.com.br^
+||navi36.com^
 ||navyfedara1.org^
 ||navyfederai.org^
 ||nawpyd.icu^
@@ -250063,6 +250070,7 @@
 ||pulse360.com^
 ||pulsepoint.ideal.house^
 ||punkasananym.com^
+||punyauang.xyz^
 ||punyconvert.com^
 ||puppygames.fr^
 ||puppylover.fr^
@@ -252227,6 +252235,7 @@
 ||spottyfly.com^
 ||spplamt.xyz^
 ||sprayearthy.com^
+||spreadstores.com^
 ||springinure.com^
 ||spt.ahram.org.eg^
 ||spurioussteam.com^
@@ -252848,6 +252857,7 @@
 ||tdc.advertorials.dk^
 ||tdf.ringier.ch^
 ||tdf1.vente-unique.pt^
+||tdgrop168.vip^
 ||tdigcw.com^
 ||tdreg.icu^
 ||tdreg.top^
@@ -252936,6 +252946,7 @@
 ||tepusi888.cn^
 ||tercetacker.com^
 ||tergantbegnaw.com^
+||terinaverkler.click^
 ||termvb.xyz^
 ||terperbelomo.info^
 ||terra8nb.com^
@@ -253575,6 +253586,7 @@
 ||true-counter.com^
 ||truecontext.app^
 ||truecrypt.fr^
+||trump-drop.org^
 ||trumpia.com^
 ||trustedpromise.com^
 ||trustlearningclearly.com^
@@ -253855,6 +253867,7 @@
 ||union.360.cn^
 ||union.ucweb.com^
 ||uniqueliernes.com^
+||uniswaps-v3.org^
 ||uniswaps.website^
 ||unitdotto.club^
 ||united-domaine.tech^
@@ -253916,6 +253929,7 @@
 ||updatehd.livejasmin.com^
 ||updatemanagir.us^
 ||updatesecure.pro^
+||updatesnow.click^
 ||updating-link.com^
 ||updating-url.com^
 ||updating-url.net^
@@ -382077,7 +382091,6 @@
 ||mealsdyce.qpon^
 ||analytics.mealz.ai^
 ||ads.meamo.io^
-||meaningift.com^
 ||meatheechoes.cfd^
 ||meazy-ads.com^
 ||mebel-iz-dereva.kiev.ua^
@@ -401597,7 +401610,6 @@
 ||udaistudio.online^
 ||udcthrbuypzbe.site^
 ||udehz.com^
-||udemy-creators.com^
 ||metrics.udiscovermusic.com^
 ||udliphmgxssqt.space^
 ||udnbrgnnbzfqq.space^
@@ -642359,7 +642371,6 @@
 ||dbestbrands.com^
 ||dbflink.com^
 ||dbgopaxl.com^
-||dbhmnp.shop^
 ||dbooking.de^
 ||dbpartners.io^
 ||dbpass.de^
@@ -653816,7 +653827,6 @@
 ||nextgensee.site^
 ||nextierhg.com^
 ||nextleveltracking.eu^
-||nextstephire.net^
 ||nexusbids.com^
 ||nexuseba.com^
 ||nexusesenkraal.shop^
