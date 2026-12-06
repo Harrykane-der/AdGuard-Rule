@@ -1,4 +1,33 @@
 !-------------白名单---------------
+# 1. DNS 域名放行
+@@||unfiltered.adguard-dns.com^$important
+@@||dns.alidns.com^$important
+@@||dns.google^$important
+@@||cloudflare-dns.com^$important
+
+# 2. AliDNS IP 放行 (dns.alidns.com)
+@@||223.5.5.5^$important
+@@||223.6.6.6^$important
+@@||2400:3200::1^$important
+@@||2400:3200:baba::1^$important
+
+# 3. AdGuard DNS Unfiltered IP 放行 (unfiltered.adguard-dns.com)
+@@||94.140.14.140^$important
+@@||94.140.14.141^$important
+@@||2a10:50c0::1:ff^$important
+@@||2a10:50c0::2:ff^$important
+
+# 4. Google Public DNS IP 放行 (dns.google)
+@@||8.8.8.8^$important
+@@||8.8.4.4^$important
+@@||2001:4860:4860::8888^$important
+@@||2001:4860:4860::8844^$important
+
+# 5. Cloudflare DNS IP 放行 (cloudflare-dns.com)
+@@||1.1.1.1^$important
+@@||1.0.0.1^$important
+@@||2606:4700:4700::1111^$important
+@@||2606:4700:4700::1001^$important
 
 #图床
 @@||pic.imgdb.cn^$important
