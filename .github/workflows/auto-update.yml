@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  Update_Filters:
+  Update_Rules:
     runs-on: ubuntu-latest
 
     steps:
