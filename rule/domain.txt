@@ -1,7 +1,7 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - domain.txt
-# Update time: 2026-12-06 11:17:12
+# Update time: 2026-12-06 11:18:35
 # Expires: 12 hours
-# Total: 665037
+# Total: 665054
 # Repo URL:: https://github.com/hululu1068/AdGuard-Rule
 
 ###################################   合并/去重自以下规则   ####################################
@@ -1433,7 +1433,6 @@
 ||bncentertainment.com^
 ||bnidigital.com^
 ||bombardina.pl^
-||booking.id36183016.date^
 ||boutiqueondemand.com^
 ||bradcroninnapo82.myshopify.com^
 ||breakshirts.com^
@@ -1491,6 +1490,7 @@
 ||cracksway.com^
 ||cryptot.net^
 ||customizerbox.com^
+||cutty.app^
 ||cycle100percent.com^
 ||czasnakino.pl^
 ||czwcvfbc.page.link^
@@ -1537,14 +1537,11 @@
 ||ecomicrolab.com^
 ||ecs-online.ffm.to^
 ||edwardjhutley107375938786edwardjrhutley70205433153583usps.com^
-||elonmusk2x.org^
-||eltacosu.lol^
 ||emberio.com^
 ||enchantestore.myshopify.com^
 ||envisiongear.com^
 ||equiwarmpro.co^
 ||eset.co.il^
-||eshaalfawson.shop^
 ||esl-gaming.com^
 ||estiloserena.com.br^
 ||etaindia.org^
@@ -1605,7 +1602,6 @@
 ||findglocal.com^
 ||finnews7.wordpress.com^
 ||fitgirl-repacks-site.org^
-||fitgirl-repacks.vip^
 ||fiusps.com^
 ||fixpub.com^
 ||flattee.com^
@@ -1759,7 +1755,6 @@
 ||kra18.com^
 ||kuyhaa.cc^
 ||lasercutjewelry.net^
-||laterrhymeascertain.world^
 ||lds.xyz^
 ||lemstore.com^
 ||leonoremanry.sa.com^
@@ -1778,10 +1773,10 @@
 ||lisabuddy.com^
 ||litcomplex.com^
 ||load.365analytics.xyz^
-||lomoor.com^
 ||look-like-star.myshopify.com^
 ||lozly.com^
 ||lp.voucheras.com^
+||lskg.shop^
 ||lucatee.com^
 ||lucchesestore.online^
 ||lucidtiger.com^
@@ -1862,6 +1857,7 @@
 ||navi56.com^
 ||navi59.ru^
 ||navi6.com^
+||navi63.com^
 ||navi65.com^
 ||navi66.ru^
 ||navi69.com^
@@ -1940,6 +1936,7 @@
 ||onlyfanstake.pro^
 ||onrunningshop.com^
 ||ontario-energy.com^
+||organiclife24.info^
 ||oschad.easypayment.me^
 ||outel.abmarketworks.com^
 ||outlet-alfresco.com^
@@ -1950,6 +1947,7 @@
 ||pages.tempisite.com^
 ||pandzee.com^
 ||paradisevs.com^
+||parajumperssalg.com^
 ||path2zillion.com^
 ||peekpok.com^
 ||penguinnow.com^
@@ -1961,6 +1959,7 @@
 ||phgliders.com^
 ||philsshorthairorientalkittens.com^
 ||phirussacmush.net^
+||pinjamanduit.lol^
 ||pinjamanrupiah.xyz^
 ||pinjamteman.top^
 ||pinjamuang.top^
@@ -2007,6 +2006,8 @@
 ||rustdesk.secure-box.de^
 ||sakuradate.com^
 ||saveeeee.myshopify.com^
+||sberbank.www.mvideo.id19045617.info^
+||scanoe.info^
 ||seagulltee.com^
 ||seans24.com.pl^
 ||seasonsofficial.com^
@@ -2032,7 +2033,6 @@
 ||singleflirt.com^
 ||skincheap.com^
 ||skinszone.net^
-||skipped.vip^
 ||skyfollowerbridge.com^
 ||sligen.com^
 ||slimsyrups.ca^
@@ -2066,7 +2066,6 @@
 ||stingcool-com.myshopify.com^
 ||storagestory.com^
 ||store-aleteia.org^
-||store-uni-app.com^
 ||store25848025.company.site^
 ||storecollegeonline.com^
 ||storesp.com^
@@ -2094,8 +2093,10 @@
 ||teezill.com^
 ||telegramweb.vercel.app^
 ||telemarktalk.com^
+||terinaverkler.click^
 ||terverystaio.info^
 ||teslacar.io^
+||teslatime.net^
 ||theeaglebrand.company.site^
 ||theneurobalancetherapy.org^
 ||theonepercentcommunity.com^
@@ -2141,13 +2142,11 @@
 ||unifully.com^
 ||uniswap.host^
 ||uniswap.ro^
-||uniswap1.life^
 ||uniswapagent.com^
 ||uniswapai.xyz^
 ||uniswapapp.xyz^
 ||uniswapbot.xyz^
 ||uniswapcapital.xyz^
-||uniswapcriterion.org^
 ||uniswapdao.xyz^
 ||uniswapdefi.xyz^
 ||uniswapetf.xyz^
@@ -2162,6 +2161,7 @@
 ||uniswaptoken.xyz^
 ||uniswaptrading.xyz^
 ||universityofqatarrectorate.godaddysites.com^
+||updatesnow.click^
 ||upfilm.pl^
 ||uplevelreward.com^
 ||uprising.kip.pro^
@@ -2169,6 +2169,7 @@
 ||us99.pro^
 ||uschse04.my03.com^
 ||uusilemmikki.com^
+||uydrnhsb.info^
 ||valeofoodsgroup.com^
 ||validsteamkeys.com^
 ||vanced-official.com^
@@ -2198,7 +2199,6 @@
 ||vod-tv.pl^
 ||vod.film^
 ||vodfix.pl^
-||vodlist.com^
 ||volcomofficial.com^
 ||voucheras.com^
 ||w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app^
@@ -73755,6 +73755,7 @@
 ||afgodscarpe.com^
 ||aforeoxazin.com^
 ||afounderaggedy.com^
+||afrdavwrmoezr.space^
 ||afreshpixiesepirote.cyou^
 ||aftrk1.com^
 ||aftrk3.com^
@@ -74578,6 +74579,7 @@
 ||blooiedairioaters.qpon^
 ||bloopersporouscaunch.cfd^
 ||bloopromaika.cfd^
+||blossomrainbow.pro^
 ||blotternongoulan.cyou^
 ||blottomolassy.cfd^
 ||blowingwind.xyz^
@@ -77174,6 +77176,7 @@
 ||gitalinnuance.com^
 ||gitoninmegrel.com^
 ||gjkrwpafad.com^
+||gjryxedtnvuwg.online^
 ||gjuf2qyz4u14x9ouo587z833.cfd^
 ||gjxqkypxmgevy.website^
 ||gkc5gh8wg7mve6zyp87nxb6p.cfd^
@@ -77765,6 +77768,7 @@
 ||icebonepettotamarin.cfd^
 ||icetechus.com^
 ||icetything.cfd^
+||icmepyigvrwla.website^
 ||id5-tech.io^
 ||idatievineovering.qpon^
 ||idealvergent.cyou^
@@ -78021,6 +78025,7 @@
 ||jibmanbludger.com^
 ||jibmanjudokasparture.cfd^
 ||jicamasmiscrop.qpon^
+||jifikwqzupjmz.site^
 ||jigsawnportly.rest^
 ||jilteekookri.com^
 ||jimmersoaks.qpon^
@@ -78624,6 +78629,7 @@
 ||lqtxaxvnpa.com^
 ||lr-in.com^
 ||lr8znx4rnowrb5owqkq1kmh.cfd^
+||lrfikwde.com^
 ||lsburely.com^
 ||lsouzncptvpzm.online^
 ||lsoyvhsesurdq.store^
@@ -79325,6 +79331,7 @@
 ||nurryfegsobb.cfd^
 ||nutatelust.com^
 ||nutcakesinking.click^
+||nutcouleeghylls.cyou^
 ||nutlikecrooch.cfd^
 ||nutterguava.cyou^
 ||nutwoodsobolessillily.cyou^
@@ -81280,6 +81287,7 @@
 ||srvpcn.com^
 ||srvtrck.com^
 ||ssafzpcia.com^
+||ssajghqvljejv.site^
 ||sskzlabs.com^
 ||sstortorus.com^
 ||stabbercotonia.cyou^
@@ -81456,6 +81464,7 @@
 ||swivetstithy.cyou^
 ||swobbottsintrail.cfd^
 ||swordedsuresh.cfd^
+||swtvfdcbzjvae.site^
 ||syceesamekhsalumnae.cfd^
 ||syconesglue.qpon^
 ||syconidexcheat.cfd^
@@ -228388,8 +228397,6 @@
 ||klik.top^
 ||klik.zeus.fun^
 ||nawala.my^
-||gjryxedtnvuwg.online^
-||nutcouleeghylls.cyou^
 ||3ckz.com^
 ||3vetz.com^
 ||adblockermax.com^
@@ -240233,6 +240240,7 @@
 ||bonuscaf.com^
 ||boobausauhipsa.net^
 ||boohooonly.com^
+||booking.id36183016.date^
 ||bookpdf.services^
 ||bookpostponemoreover.com^
 ||boom.ro^
@@ -242881,11 +242889,13 @@
 ||elixmedia.com^
 ||ellcurvth.com^
 ||elmnxeembokgd.space^
+||elonmusk2x.org^
 ||elooksjustli.one^
 ||elopatchwork.com^
 ||elowriderst.com^
 ||elsmom.xyz^
 ||elsynmlw.fun^
+||eltacosu.lol^
 ||eltdeh.top^
 ||elvebussing.rest^
 ||elvermehwretched.com^
@@ -243055,6 +243065,7 @@
 ||esgher.fun^
 ||esgher.site^
 ||esgic.1.p2l.info^
+||eshaalfawson.shop^
 ||eslbahw.top^
 ||eslprologmvp.com^
 ||eslprotourmvp.com^
@@ -243539,6 +243550,7 @@
 ||fishboardcrew.com^
 ||fit4form.fr^
 ||fitges.oewabox.at^
+||fitgirl-repacks.vip^
 ||fitness-for-ever.com^
 ||fiwyjar.cn^
 ||fixbonus.com^
@@ -246264,6 +246276,7 @@
 ||latamdcs.com^
 ||latcherjeannieturrets.click^
 ||late-bloomingwalluphospital.com^
+||laterrhymeascertain.world^
 ||latest-songs.com^
 ||latest.android-central.news^
 ||latribuen.fr^
@@ -246786,6 +246799,7 @@
 ||lolhello.com^
 ||lolshock.com^
 ||loltrain.com^
+||lomoor.com^
 ||lonaci.fr^
 ||londontea.net^
 ||loneeaglerecords.com^
@@ -251558,6 +251572,7 @@
 ||skinnedjets.com^
 ||skinstrip.net^
 ||skip.oewabox.at^
+||skipped.vip^
 ||skirlakawai.com^
 ||skluff.com^
 ||skocz.pl^
@@ -252342,6 +252357,7 @@
 ||storage.softure.com^
 ||storagesew.com^
 ||store-downloads.com^
+||store-uni-app.com^
 ||storedpiacaba.qpon^
 ||storelive.co^
 ||storiesnexus.com^
@@ -253673,6 +253689,8 @@
 ||union.360.cn^
 ||union.ucweb.com^
 ||uniqueliernes.com^
+||uniswap1.life^
+||uniswapcriterion.org^
 ||uniswaps.website^
 ||unitdotto.club^
 ||united-domaine.tech^
@@ -254140,6 +254158,7 @@
 ||vnumlkbuujd.com^
 ||vnvmif.cn^
 ||vod-media-aka.warnermediacdn.com^
+||vodlist.com^
 ||vodoustoichivshperplat.com^
 ||vodus-api-serverless.azurewebsites.net^
 ||vodus-api.azurewebsites.net^
@@ -364938,7 +364957,6 @@
 ||analytics.cutanddry.com^
 ||cute-cursor.com^
 ||cuttherope.ie^
-||cutty.app^
 ||cuturls.net^
 ||cutw3.com^
 ||cuublqdogywfx.space^
@@ -399226,7 +399244,6 @@
 ||teslaassembly.org^
 ||teslacoininc.org^
 ||usw-ops5x-sentry-gpuca-prd.teslafleet.akadns.net^
-||teslatime.net^
 ||tesler-inc.trade^
 ||tesler.software^
 ||fleet-telemetry.teslita.com^
