@@ -2,6 +2,7 @@
 
 #图床
 @@||pic.imgdb.cn^$important
+@@||kimmch6.dpdns.org^$important
 
 #微信支付
 @@||payapp.weixin.qq.com^$important
